@@ -51,5 +51,34 @@ print("Dataset shape:", df.shape)
 
 **Expected shape:** `(50000, 2)`
 
-## Model Accuracy
-To be updated after evaluation.
+## Model Performance
+
+- Algorithm: Logistic Regression
+- Feature Extraction: CountVectorizer (Bag of Words)
+- Maximum Features: 10,000
+- Training Samples: 40,000
+- Testing Samples: 10,000
+- Test Accuracy: **88.10%**
+
+### Classification Results
+
+| Metric | Negative | Positive |
+|---|---:|---:|
+| Precision | 0.88 | 0.88 |
+| Recall | 0.88 | 0.88 |
+| F1-score | 0.88 | 0.88 |
+
+### Stretch Goal: Stop Word Removal
+
+| Experiment | Accuracy |
+|---|---:|
+| Without stop word removal | 88.10% |
+| With stop word removal | 87.61% |
+
+Removing English stop words resulted in a slight decrease in accuracy.
+
+### Conclusion
+
+The Logistic Regression model achieved 88.10% test accuracy on 10,000 unseen IMDB reviews. The experiment demonstrated how Bag of Words converts text into numerical features and how traditional machine learning can perform sentiment classification.
+
+The model also struggled with contextual expressions such as "not bad at all", highlighting a limitation of the Bag of Words approach.
