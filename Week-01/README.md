@@ -20,7 +20,36 @@ as positive or negative.
 - Logistic Regression
 
 ## Dataset
-IMDB Dataset of 50K Movie Reviews
+Source: Kaggle – IMDB Dataset of 50K Movie Reviews
+
+Total reviews: 50,000
+
+Features: Review, Sentiment
+
+Classes: Positive and Negative
+
+File format: CSV
+
+Dataset Setup
+
+The dataset is not included in this repository due to its file size.
+
+Download IMDB Dataset.csv from the Kaggle link above.
+
+Upload the CSV file to Google Colab when prompted.
+
+Load the dataset using Pandas:
+
+from google.colab import files
+import pandas as pd
+
+uploaded = files.upload()
+
+df = pd.read_csv("IMDB Dataset.csv")
+
+print("Dataset shape:", df.shape)
+
+Expected shape: (50000, 2)
 
 ## Model Accuracy
 To be updated after evaluation.
