@@ -1,4 +1,4 @@
-# Week-02 – TF-IDF and Model Optimization
+# Week 2 – TF-IDF and Model Optimization
 
 ## Overview
 In Week 2, the IMDB Movie Review Sentiment Analysis project was enhanced using TF-IDF vectorization and different machine learning algorithms. The objective was to improve upon the Week 1 baseline model and explore model evaluation and hyperparameter tuning.
